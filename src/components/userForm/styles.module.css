@@ -1,0 +1,90 @@
+.formContainer {
+  background: #ffffff;
+  border: 2px solid #000000;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px;
+  max-width: 500px;
+  width: 100%;
+}
+
+.formContainer h2 {
+  margin: 0 0 20px 0;
+  font-size: 24px;
+  text-align: center;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 10px;
+}
+.formGroup {
+  margin-bottom: 15px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.formGroup input,
+.formGroup select {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #000000;
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  outline: none;
+  border-color: #000000;
+  background: #f5f5f5;
+}
+
+.inputError {
+  border-color: #000000 !important;
+  background: #cccccc !important;
+}
+
+.errorMessage {
+  display: block;
+  color: #000000;
+  font-size: 12px;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.buttonGroup {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.buttonGroup button {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #000000;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btnPrimary {
+  background: #000000;
+  color: #ffffff;
+}
+
+.btnPrimary:hover {
+  background: #333333;
+}
+
+.btnSecondary {
+  background: #ffffff;
+  color: #000000;
+}
+
+.btnSecondary:hover {
+  background: #f5f5f5;
+}
